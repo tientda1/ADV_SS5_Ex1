@@ -1,0 +1,25 @@
+
+> check:overview
+> node scripts/check-overview.mjs
+
+PASS  GET /api/overview trả 200
+PASS  window.from bằng asOf
+PASS  window.to bằng asOf + 6 ngày
+PASS  window.days bằng 7
+PASS  rooms.total lớn hơn 0
+PASS  capacityMinutes bằng số phòng × 540 × 7
+PASS  occupancyRate đúng công thức và làm tròn 1 chữ số
+PASS  upcoming là mảng
+PASS  upcoming tối đa 5 dòng
+PASS  upcoming sắp xếp theo ngày rồi giờ
+PASS  upcoming không có lịch trong quá khứ
+PASS  POST /api/bookings tạo được lịch kiểm thử (2026-12-11 08:00–08:30)
+PASS  Số lịch tăng đúng 1 sau khi tạo lịch còn hiệu lực
+PASS  Số phút đã đặt tăng đúng 30 phút
+PASS  Tìm thấy lịch kiểm thử trong danh sách lịch còn hiệu lực
+PASS  Hủy được lịch kiểm thử
+PASS  Số lịch quay về ban đầu sau khi hủy
+PASS  Số phút quay về ban đầu sau khi hủy
+PASS  Lịch đã hủy không xuất hiện trong upcoming
+
+Tất cả kiểm tra đều đạt.
